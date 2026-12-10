@@ -1,7 +1,10 @@
-"""Print the one-line entry, then save it to /output."""
+"""Printer excuse open: print the excuse, then save it."""
 import os
 
-ENTRY = 'The printer jammed on the contract, scanned the lunch menu perfectly, and is now negotiating its own terms.'
+ENTRY = (
+    "The printer jammed on the contract, scanned the lunch menu "
+    "perfectly, and is now negotiating its own terms."
+)
 
 
 def main():
